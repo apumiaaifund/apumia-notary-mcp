@@ -1,0 +1,3 @@
+runtime: remote
+url: https://apumia.space/mcp
+wellKnown: https://apumia.space/.well-known/mcp.json
